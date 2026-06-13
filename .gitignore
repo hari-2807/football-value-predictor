@@ -1,0 +1,51 @@
+# ─────────────────────────────────────────────
+# FootballIQ — .gitignore
+# ─────────────────────────────────────────────
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# Jupyter — ignore checkpoint folders only, commit .ipynb files normally
+.ipynb_checkpoints/
+
+# Data — too large for GitHub
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.zip
+
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Models — .pkl files ARE committed (app needs them)
+models/__pycache__/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs
+*.log
